@@ -1,5 +1,7 @@
 const GUARDIAN_SEARCH_URL = "https://content.guardianapis.com/search";
-const GUARDIAN_QUERY = "The Kindness of Strangers";
+// Quoted phrase: Guardian's q treats unquoted words as OR, which would match
+// almost every article ("the", "of") instead of this specific series.
+const GUARDIAN_QUERY = '"The Kindness of Strangers"';
 
 // Returns items in the same shape as the rss2json feeds consumed by the app.
 export async function handler() {
