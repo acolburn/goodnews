@@ -8,6 +8,7 @@ const FEED_URLS = [
   "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.positive.news%2Ffeed%2F",
   "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.goodnewsnetwork.org%2Fcategory%2Fnews%2Ffeed",
   "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.optimistdaily.com%2Ffeed%2F",
+  "/.netlify/functions/guardian-feed",
 ];
 
 const previewImageCache = new Map();
